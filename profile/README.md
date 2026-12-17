@@ -1,6 +1,6 @@
 Astro Atomica is an engineering design studio in San Francisco. We build DIY engineering projects and share them on [YouTube](https://www.youtube.com/@AstroAtomica).
 
-[Website](https://www.astroatomica.com/) · [YouTube](https://www.youtube.com/@AstroAtomica) · [X](https://x.com/Astro_Atomica) · [Instagram](https://instagram.com/astroatomica) · [TikTok](https://www.tiktok.com/@astro_atomica) · [Printables](https://www.printables.com/@AstroAtomica_1774850) · [LinkedIn](https://linkedin.com/company/astro-atomica)
+[astroatomica.com](https://www.astroatomica.com/) · [Projects](https://projects.astroatomica.net/) · [Shop](https://www.etsy.com/shop/AstroAtomica) · [YouTube](https://www.youtube.com/@AstroAtomica) · [X](https://x.com/Astro_Atomica) · [Instagram](https://instagram.com/astroatomica) · [TikTok](https://www.tiktok.com/@astro_atomica) · [Printables](https://www.printables.com/@AstroAtomica_1774850) · [LinkedIn](https://linkedin.com/company/astro-atomica)
 
 ## Projects
 
@@ -9,7 +9,7 @@ Astro Atomica is an engineering design studio in San Francisco. We build DIY eng
 - **[Locis](https://loc.is)** — Short-code URLs for physical places, with location pages built from the semantic web
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
 - **[Project Directory](https://projects.astroatomica.net/)** — Our project microsites and engineering case studies
-- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app. Report bugs and request features in [Minecraft-BlockBrain-Public](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public)
+- **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app. Report bugs and request features in [Minecraft-BlockBrain-Public](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public). [BlockBrain merch](https://www.etsy.com/shop/AstroAtomica?section_id=61555897)
 
 ## People
 
