@@ -10,4 +10,4 @@ Astro Atomica is an engineering design studio in San Francisco. We build DIY eng
 ## People
 
 - **Justin Kruger** — Co-founder · [@jDavidnet](https://github.com/jDavidnet)
-- **Alli Kruger** — Co-founder, COO · [@positivelyalli](https://github.com/positivelyalli)
+- **Alli Kruger** — Co-founder · [@positivelyalli](https://github.com/positivelyalli)
