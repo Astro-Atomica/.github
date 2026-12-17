@@ -10,6 +10,8 @@ Astro Atomica is an engineering design studio in San Francisco. We build DIY eng
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
 - **[Project Directory](https://projects.astroatomica.net/)** — Our project microsites and engineering case studies
 - **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app. Report bugs and request features in [Minecraft-BlockBrain-Public](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public). [BlockBrain merch](https://www.etsy.com/shop/AstroAtomica?section_id=61555897)
+- **Kessel** — Coming soon
+- **Warp Drive** — Coming soon
 
 ## People
 
