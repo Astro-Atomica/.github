@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.astroatomica.com/"><img src="ufo.gif" width="360" alt="Astro Atomica UFO logo, spinning"></a></p>
+<a href="https://www.astroatomica.com/"><img src="ufo.gif" align="right" width="260" alt="Astro Atomica UFO logo, spinning"></a>
 
 Astro Atomica is an engineering design studio in San Francisco. We build DIY engineering projects and share them on [YouTube](https://www.youtube.com/@AstroAtomica).
 
