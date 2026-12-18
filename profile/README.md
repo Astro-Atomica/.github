@@ -10,7 +10,7 @@ Astro Atomica is an engineering design studio in San Francisco. We build DIY eng
 - **[Henge](https://projects.astroatomica.net/henge/)** — An adaptive game timer for tabletop games, with [engineering case studies](https://projects.astroatomica.net/henge/case-studies/) (iOS beta, Android in development)
 - **[Locis](https://loc.is)** — Short-code URLs for physical places, with location pages built from the semantic web
 - **[Agentic Project Template](https://github.com/Astro-Atomica/agentic-project-template)** — A reusable project harness for human-and-agent software work, in any language
-- **[Project Directory](https://projects.astroatomica.net/)** — Our project microsites and engineering case studies
+- **[Project Microsites](https://projects.astroatomica.net/)** — Our project microsites and engineering case studies
 - **[BlockBrain](https://blockbrain.gg)** — A Minecraft web app. Report bugs and request features in [Minecraft-BlockBrain-Public](https://github.com/Astro-Atomica/Minecraft-BlockBrain-Public). [BlockBrain merch](https://www.etsy.com/shop/AstroAtomica?section_id=61555897)
 - **Kessel** — Coming soon
 - **Warp Drive** — Coming soon
