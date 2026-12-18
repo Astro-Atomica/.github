@@ -2,6 +2,8 @@ Astro Atomica is an engineering design studio in San Francisco. We build DIY eng
 
 [astroatomica.com](https://www.astroatomica.com/) · [Projects](https://projects.astroatomica.net/) · [Shop](https://www.etsy.com/shop/AstroAtomica) · [YouTube](https://www.youtube.com/@AstroAtomica) · [X](https://x.com/Astro_Atomica) · [Instagram](https://instagram.com/astroatomica) · [TikTok](https://www.tiktok.com/@astro_atomica) · [Printables](https://www.printables.com/@AstroAtomica_1774850) · [LinkedIn](https://linkedin.com/company/astro-atomica)
 
+**Current stack:** [TypeScript](https://www.typescriptlang.org/) · [Effect](https://effect.website/) · [Rust](https://www.rust-lang.org/) · [Electron](https://www.electronjs.org/) · [Capacitor](https://capacitorjs.com/) · [Godot](https://godotengine.org/) · [Nx](https://nx.dev/)
+
 ## Projects
 
 - **Protostar** — Data visualization and benchmarking for PC hardware videos: D3 charts, data stories and 4K export (in development)
