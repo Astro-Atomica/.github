@@ -1,3 +1,5 @@
+<p align="center"><a href="https://www.astroatomica.com/"><img src="ufo.gif" width="360" alt="Astro Atomica UFO logo, spinning"></a></p>
+
 Astro Atomica is an engineering design studio in San Francisco. We build DIY engineering projects and share them on [YouTube](https://www.youtube.com/@AstroAtomica).
 
 [astroatomica.com](https://www.astroatomica.com/) · [Projects](https://projects.astroatomica.net/) · [Shop](https://www.etsy.com/shop/AstroAtomica) · [YouTube](https://www.youtube.com/@AstroAtomica) · [X](https://x.com/Astro_Atomica) · [Instagram](https://instagram.com/astroatomica) · [TikTok](https://www.tiktok.com/@astro_atomica) · [Printables](https://www.printables.com/@AstroAtomica_1774850) · [LinkedIn](https://linkedin.com/company/astro-atomica)
